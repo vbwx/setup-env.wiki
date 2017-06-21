@@ -1,8 +1,24 @@
-# Inheritance tree
-* all
+## Inheritance tree
+* common
   * darwin
+    * _aqua_
   * linux
+    * _gnome_
+    * _kde_
+    * &hellip;
     * centos
+      * _gnome_
+      * _kde_
+      * &hellip;
     * debian
+      * _gnome_
+      * _kde_
+      * &hellip;
     * fedora
+      * _gnome_
+      * _kde_
+      * &hellip;
     * ubuntu
+      * _gnome_
+      * _kde_
+      * &hellip;
