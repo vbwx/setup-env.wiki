@@ -1,7 +1,6 @@
 ## Inheritance tree
 * common
   * darwin
-    * _aqua_
   * linux
     * _gnome_
     * _kde_
