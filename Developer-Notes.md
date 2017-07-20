@@ -7,7 +7,7 @@
     * &hellip;
     * centos
       * _gnome_
-      * _kde_
+      * _xfce_
       * &hellip;
     * debian
       * _gnome_
@@ -15,7 +15,7 @@
       * &hellip;
     * fedora
       * _gnome_
-      * _kde_
+      * _xfce_
       * &hellip;
     * ubuntu
       * _gnome_
@@ -24,9 +24,9 @@
   * bsd
     * freebsd
       * _gnome_
-      * _kde_
+      * _xfce_
       * &hellip;
     * openbsd
       * _gnome_
-      * _kde_
+      * _lxde_
       * &hellip;
